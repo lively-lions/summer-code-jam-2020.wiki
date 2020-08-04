@@ -11,7 +11,7 @@ Requires python 3.8+ (with pip)
   - git clone https://github.com/{your-username}/summer-code-jam-2020
 - [Setup (for development)](#setup-(for-development))
 
-### PR your-Repo -> lively-lions/summer-code-jam-2020
+### PushRequest your-Repo -> lively-lions/summer-code-jam-2020
 **To reflect your code in the project, you should send the PR from your repo to the lively-lions.**
 - [Before : Sync to lively-lions](#sync-a-fork)
 - Make a new branch.
