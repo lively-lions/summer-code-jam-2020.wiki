@@ -52,21 +52,6 @@ mkdir .venv
 (python3 -m) pipenv shell
 ```
 
-
----
-
-
-## Setup 
-To run the game, you will need to install all the dependencies (in Pipfile).
-
-Run commands (from this directory):
-```
-pip install pipenv
-mkdir .venv
-pipenv install
-```
-
-
 ---
 ## team members
 - whywhyy @whywhyy#2263 
