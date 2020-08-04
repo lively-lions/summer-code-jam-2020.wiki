@@ -9,7 +9,7 @@ Requires python 3.8+ (with pip)
   - fork [https://github.com/lively-lions/summer-code-jam-2020](https://github.com/lively-lions/summer-code-jam-2020)
 - Clone in your repo. 
   - git clone https://github.com/{your-username}/summer-code-jam-2020
-- [Setup (for development)](#setup-(for-development))
+- [Setup (for development)](#setup-for-development)
 
 ### PullRequest YourRepo -> lively-lions/summer-code-jam-2020
 **To reflect your code in the project, you should send the PR from your repo to the lively-lions.**
@@ -37,7 +37,7 @@ Requires python 3.8+ (with pip)
 
 ---
 
-## Setup (for development)
+## Setup for development
 To prepare for development, run commands (from this directory):
 
 ```
